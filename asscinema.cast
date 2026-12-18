@@ -1,0 +1,12 @@
+{"version": 2, "width": 116, "height": 50, "timestamp": 1797575762, "env": {"SHELL": "/bin/bash", "TERM": "xterm-256color"}}
+[0.274715, "o", "\u001b]666;vte.shell.postexec=0\u001b\\"]
+[0.280876, "o", "\u001b]7;file://pani-malar-siba-HP-Laptop-15-fd0xxx/home/pani-malar-siba\u001b\\"]
+[0.28121, "o", "\u001b]0;pani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx:~\u001b\\\u001b]666;vte.shell.precmd!\u001b\\"]
+[0.281754, "o", "\u001b[?2004h"]
+[0.281806, "o", "\u001b]0;pani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx: ~\u0007\u001b[01;32mpani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx\u001b[00m:\u001b[01;34m~\u001b[00m$ "]
+[2211.748095, "r", "116x51"]
+[2211.749725, "o", "\r\u001b[K\r\u001b]0;pani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx: ~\u0007\u001b[01;32mpani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx\u001b[00m:\u001b[01;34m~\u001b[00m$ "]
+[12098.278638, "r", "106x51"]
+[12098.279298, "o", "\r\u001b[K\r\u001b]0;pani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx: ~\u0007\u001b[01;32mpani-malar-siba@pani-malar-siba-HP-Laptop-15-fd0xxx\u001b[00m:\u001b[01;34m~\u001b[00m$ "]
+[12101.398462, "o", "\u001b[?2004l\r\r\n"]
+[12101.398585, "o", "exit\r\n"]
